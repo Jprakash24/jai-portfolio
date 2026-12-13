@@ -1,6 +1,6 @@
 import emailjs from '@emailjs/browser'
 import React, { useRef, useState } from 'react'
-import TitleHeader from '../components/TitleHeader'
+import TitleHeader from '../Components/TitleHeader'
 import ContactExperience from '../Components/ContactExperience'
 
 const Contact = () => {

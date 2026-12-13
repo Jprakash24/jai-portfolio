@@ -1,8 +1,8 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
-import Button from "../components/Button";
+import Button from "../Components/Button";
 import { words } from "../constants";
-import HeroExperience from "../components/HeroModels/HeroExperience";
+import HeroExperience from "../Components/HeroModels/HeroExperience";
 import AnimatedCounter from "../Components/AnimatedCounter";
 
 const Hero = () => {

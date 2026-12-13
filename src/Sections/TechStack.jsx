@@ -1,5 +1,5 @@
 import React from "react";
-import TitleHeader from "../components/TitleHeader";
+import TitleHeader from "../Components/TitleHeader";
 import { techStackIcons, techStackImgs } from "../constants/index"
 import TechIcon from "../Components/Models/TechLogos/TechIcon";
 import { useGSAP } from "@gsap/react";

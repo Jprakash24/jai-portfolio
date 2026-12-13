@@ -1,7 +1,7 @@
 import React from 'react'
-import TitleHeader from '../components/TitleHeader'
+import TitleHeader from '../Components/TitleHeader'
 import { testimonials } from '../constants'
-import GlowCard from '../components/GlowCard'
+import GlowCard from '../Components/GlowCard'
 
 const Testimonials = () => {
   return (
