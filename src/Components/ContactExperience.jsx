@@ -6,7 +6,7 @@ import { OrbitControls } from '@react-three/drei'
 
 const ContactExperience = () => {
   return (
-    <Canvas camera={{position:[0,3,7], fov: 45}} shadows>
+    <Canvas camera={{position:[0,3,7], fov: 45}} shadows="pcf">
       <ambientLight intensity={0.5} color="#fff4e6" />
       <directionalLight position={[5,5,3]} intensity={2.5} color="#ffd9b3" />
       <directionalLight
