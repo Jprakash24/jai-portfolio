@@ -47,7 +47,7 @@ const ShowcaseSection = () => {
              <div className="first-project-wrapper" ref={Project1Ref}>
                 <div className="image-wrapper" >
                     <a href="https://scholarly-library.netlify.app/">
-                        <img src={`${import.meta.env.BASE_URL}images/project1.png`} alt='Ryde'/>
+                        <img src={`${import.meta.env.BASE_URL}images/project1.png`} alt='Scholarly Library student dashboard'/>
                     </a>
                 </div>
                 <div className="text-content">
@@ -61,16 +61,18 @@ const ShowcaseSection = () => {
              <div className="project-list-wrapper overflow-hidden">
                 <div className="project" ref={Project2Ref}>
                     <div className="image-wrapper bg-[#ffefdb]">
-                      <img src={`${import.meta.env.BASE_URL}images/project2.png`} alt='LIbrary Management Platform' />
+                      <img src={`${import.meta.env.BASE_URL}images/project2.png`} alt='BookWise book discovery interface'/>
                     </div>
-                      <h2>Library Management System</h2>
+                    <p className="mt-4 text-sm uppercase tracking-wide text-blue-50">Practice Project</p>
+                    <h2>BookWise — Book Discovery UI</h2>
                 </div>
 
                 <div className="project" ref={Project3Ref}>
                     <div className="image-wrapper bg-[#ffe7eb]">
-                      <img src={`${import.meta.env.BASE_URL}images/project3.png`} alt='YC Directory' />
+                      <img src={`${import.meta.env.BASE_URL}images/project3.png`} alt='YC Directory startup showcase'/>
                     </div>
-                        <h2>YC Directory - A Startup ShowCase</h2>
+                    <p className="mt-4 text-sm uppercase tracking-wide text-blue-50">Practice Project</p>
+                    <h2>YC Directory — A Startup Showcase</h2>
                 </div>
              </div>
             </div>

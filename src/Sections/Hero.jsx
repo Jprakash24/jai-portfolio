@@ -50,7 +50,9 @@ const Hero = () => {
             </div>
 
             <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-            Hi, I’m Jai — a developer who thrives on real‑world challenges.              code.
+              Hi, I'm Jai — a BE (IT) student and web developer. I build clean,
+              fast and mobile-friendly websites with HTML, CSS, JavaScript and
+              React.
             </p>
 
             <Button
